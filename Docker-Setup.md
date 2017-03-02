@@ -1,5 +1,3 @@
-# Docker Setup (01.03.2017)
-
 ## Docker Engine
 
 ### Prerequisites
@@ -68,3 +66,5 @@ Links:
 - [Official Setup Guide](https://docs.docker.com/compose/install/)
 - [DigitalOcean Setup Guide](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-16-04)
 - [Command Completion](https://docs.docker.com/compose/completion/)
+
+> 01.03.2017
